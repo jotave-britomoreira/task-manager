@@ -1,0 +1,87 @@
+# Task Manager API + Angular
+
+Projeto full stack de gerenciamento de tarefas.
+
+## 📌 Tecnologias utilizadas
+
+### Backend
+- ASP.NET Core Web API
+- Entity Framework Core
+- SQL Server
+
+### Frontend
+- Angular
+- TypeScript
+- HttpClient
+
+---
+
+## 📋 Funcionalidades
+
+- Criar tarefa
+- Listar tarefas
+- Atualizar tarefa
+- Excluir tarefa
+- Persistência em banco SQL Server
+
+---
+
+## 🗄️ Estrutura da entidade
+
+```json
+Task {
+  id: number,
+  titulo: string,
+  descricao: string,
+  status: string,
+  dataCriacao: Date
+}
+
+⚙️ Como executar o backend
+1. Entrar na pasta do backend
+cd backend/TaskManagerAPI
+2. Restaurar dependências
+dotnet restore
+3. Rodar migrations
+dotnet ef database update
+4. Executar API
+dotnet run
+
+📍 API rodará em:
+
+http://localhost:5120
+🌐 Endpoints da API
+GET /api/Tasks → lista tarefas
+GET /api/Tasks/{id} → busca tarefa
+POST /api/Tasks → cria tarefa
+PUT /api/Tasks/{id} → atualiza tarefa
+DELETE /api/Tasks/{id} → remove tarefa
+💻 Como executar o frontend
+1. Entrar na pasta do frontend
+cd frontend
+2. Instalar dependências
+npm install
+3. Rodar aplicação Angular
+ng serve
+
+📍 Frontend:
+
+http://localhost:4200
+🔗 Comunicação Front ↔ Back
+
+O frontend consome a API via:
+
+http://localhost:5120/api/Tasks
+🧪 Teste do sistema
+Inicie o backend
+Inicie o frontend
+Acesse http://localhost:4200
+Crie uma tarefa
+Veja a lista atualizar automaticamente
+📌 Observações
+Projeto sem autenticação (CRUD simples)
+Foco em integração Angular + ASP.NET Core
+Arquitetura simples e funcional
+👨‍💻 Autor
+
+Desenvolvido como exercício de integração full stack (Angular + ASP.NET Core)
